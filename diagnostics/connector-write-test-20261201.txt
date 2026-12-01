@@ -1,0 +1,1 @@
+Plain text GitHub connector write diagnostic.
